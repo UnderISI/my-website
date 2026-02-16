@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biccas - Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #54BD95;
+            --dark-bg: #191E29;
+        }
+        body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .btn-green { background-color: var(--primary-green); color: white; border-radius: 50px; padding: 10px 25px; border: none; }
+        .btn-outline-green { border: 1px solid var(--primary-green); color: var(--primary-green); border-radius: 50px; }
+        
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%); padding: 80px 0; }
+        
+        /* Pricing Cards */
+        .pricing-card { border: none; border-radius: 20px; transition: 0.3s; padding: 30px; }
+        .pricing-card.active { background-color: var(--primary-green); color: white; transform: scale(1.05); }
+        .pricing-card.active .btn { background: white; color: var(--primary-green); }
+
+        /* Testimonial Section */
+        .testimonial-section { background-color: var(--dark-bg); color: white; border-radius: 0; padding: 100px 0; }
+        .footer-input { background: #222938; border: 1px solid #444; border-radius: 50px; color: white; padding: 12px 25px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light py-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success fs-3" href="#">Biccas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Product</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                </ul>
+                <div>
+                    <a href="#" class="text-decoration-none me-4 text-dark">Login</a>
+                    <button class="btn btn-green">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4">We're here to Increase your Productivity</h1>
+                    <p class="text-muted mb-5 fs-5">Let's make your work more organized and easily using the Taskio Dashboard with many of the latest features.</p>
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-green shadow-lg">Try free trial</button>
+                        <button class="btn btn-link text-dark text-decoration-none fw-bold">▶ View Demo</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <img src="https://via.placeholder.com/500x400" class="img-fluid rounded-4 shadow-sm" alt="Hero Illustration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 text-center">
+        <div class="container">
+            <h4 class="fw-bold mb-5">More than 25,000 teams use Collabs</h4>
+            <div class="row row-cols-2 row-cols-md-5 g-4 opacity-50">
+                <div class="col text-center fs-4 fw-bold">Unsplash</div>
+                <div class="col text-center fs-4 fw-bold">Notion</div>
+                <div class="col text-center fs-4 fw-bold">INTERCOM</div>
+                <div class="col text-center fs-4 fw-bold">descript</div>
+                <div class="col text-center fs-4 fw-bold">grammarly</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5 align-items-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold display-5">How we support our partner all over the world</h2>
+                    <p class="text-muted mt-3">SaaS become a common delivery model for many business applications, including office software, messaging, and payroll.</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-6 mb-4">
+                            <h3 class="fw-bold mb-0">4.9 / 5</h3>
+                            <p class="text-muted">⭐⭐⭐⭐⭐ Databricks</p>
+                        </div>
+                        <div class="col-6 mb-4">
+                            <h3 class="fw-bold mb-0">4.8 / 5</h3>
+                            <p class="text-muted">⭐⭐⭐⭐ Chainalysis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5">Our Features you can get</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 border-0">
+                        <img src="https://via.placeholder.com/200" class="mb-4" alt="Collaboration">
+                        <h4 class="fw-bold">Collaboration Teams</h4>
+                        <p class="text-muted">Here you can handle projects together with team virtually.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border-0">
+                        <img src="https://via.placeholder.com/200" class="mb-4" alt="Cloud Storage">
+                        <h4 class="fw-bold">Cloud Storage</h4>
+                        <p class="text-muted">No need to worry about storage because we provide up to 2TB.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border-0">
+                        <img src="https://via.placeholder.com/200" class="mb-4" alt="Daily Analytics">
+                        <h4 class="fw-bold">Daily Analytics</h4>
+                        <p class="text-muted">We always provide useful information to make it easier for you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-2">Choose Plan That's Right For You</h2>
+            <p class="text-muted mb-5">Choose plan that works best for you, feel free to contact us</p>
+            
+            <div class="bg-light d-inline-block p-2 rounded-pill mb-5 shadow-sm">
+                <button class="btn btn-white rounded-pill px-4">Bill Monthly</button>
+                <button class="btn btn-green rounded-pill px-4">Bill Yearly</button>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="pricing-card card shadow-sm">
+                        <h4 class="fw-bold">Free</h4>
+                        <p class="text-muted">Have a go and test your superpowers</p>
+                        <h2 class="fw-bold">$0</h2>
+                        <ul class="list-unstyled my-4 text-start">
+                            <li>✅ 2 Users</li>
+                            <li>✅ 2 Files</li>
+                            <li>✅ Public Share & Comments</li>
+                            <li>✅ Chat Support</li>
+                        </ul>
+                        <button class="btn btn-outline-green w-100">Signup for free</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="pricing-card card shadow active">
+                        <h4 class="fw-bold text-white">Pro</h4>
+                        <p>Experiment the power of infinite possibilities</p>
+                        <h2 class="fw-bold text-white">$8</h2>
+                        <ul class="list-unstyled my-4 text-start">
+                            <li>✅ 4 Users</li>
+                            <li>✅ All apps</li>
+                            <li>✅ Unlimited editable exports</li>
+                            <li>✅ Folders and collaboration</li>
+                        </ul>
+                        <button class="btn w-100 fw-bold shadow">Go to pro</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="pricing-card card shadow-sm">
+                        <h4 class="fw-bold">Business</h4>
+                        <p class="text-muted">Unveil new superpowers and join Design League</p>
+                        <h2 class="fw-bold">$16</h2>
+                        <ul class="list-unstyled my-4 text-start">
+                            <li>✅ All features of pro plan</li>
+                            <li>✅ Account success Manager</li>
+                            <li>✅ Single Sign-On (SSO)</li>
+                            <li>✅ Co-conception program</li>
+                        </ul>
+                        <button class="btn btn-outline-green w-100">Goto Business</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 pe-lg-5">
+                    <h2 class="fw-bold mb-4 display-6">People are Saying About DoWhith</h2>
+                    <p class="text-secondary opacity-75 mb-4">Everything you need to accept payment and grow your money anywhere on planet.</p>
+                    <p class="fs-5 italic mb-4">"I am very helped by this E-wallet application, my days are very easy to use this application and its very helpful in my life."</p>
+                    <p class="fw-bold mb-4">_ Aria Zinanrio</p>
+                    <div class="d-flex gap-2">
+                        <img src="https://via.placeholder.com/40" class="rounded-circle" alt="user">
+                        <img src="https://via.placeholder.com/40" class="rounded-circle" alt="user">
+                        <img src="https://via.placeholder.com/40" class="rounded-circle" alt="user">
+                        <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center" style="width:40px; height:40px;">▶</div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="card bg-dark border-secondary p-4 rounded-4 shadow-lg text-white">
+                        <div class="text-center mb-4">
+                            <img src="https://via.placeholder.com/50" class="mb-3" alt="icon">
+                            <h4>Get Started</h4>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="3" placeholder="What are you say?"></textarea>
+                        </div>
+                        <button class="btn btn-green w-100 py-3 fw-bold">Request Demo</button>
+                        <p class="text-center mt-3 small opacity-50">or Start Free Trial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-dark text-white border-top border-secondary">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h3 class="text-success fw-bold mb-3">Biccas</h3>
+                    <p class="text-secondary">Get started now try our product</p>
+                    <div class="position-relative">
+                        <input type="text" class="footer-input w-100" placeholder="Enter your email here">
+                        <button class="btn btn-green position-absolute end-0 top-0 m-1 rounded-circle" style="width:45px; height:45px;">→</button>
+                    </div>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled text-secondary mt-3">
+                        <li class="mb-2">Help centre</li>
+                        <li class="mb-2">Account information</li>
+                        <li class="mb-2">About</li>
+                        <li class="mb-2">Contact us</li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h5>Help and Solution</h5>
+                    <ul class="list-unstyled text-secondary mt-3">
+                        <li class="mb-2">Talk to support</li>
+                        <li class="mb-2">Support docs</li>
+                        <li class="mb-2">System status</li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h5>Product</h5>
+                    <ul class="list-unstyled text-secondary mt-3">
+                        <li class="mb-2">Update</li>
+                        <li class="mb-2">Security</li>
+                        <li class="mb-2">Beta test</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between pt-5 mt-5 border-top border-secondary text-secondary small">
+                <p>© 2022 Biccas Inc. Copyright and rights reserved</p>
+                <p>Terms and Conditions • Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
